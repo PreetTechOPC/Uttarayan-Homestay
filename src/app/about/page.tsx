@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -90,7 +89,7 @@ export default function About() {
         <span className="text-[#8A2E1E] font-label-md text-label-md tracking-widest uppercase mb-8 block">03. Our Promise</span>
         <h2 className="font-display-lg text-display-lg mb-12 leading-tight">Finding peace amidst the eternal peaks.</h2>
         <div className="space-y-6 font-body-lg text-body-lg text-on-surface-variant italic leading-relaxed">
-          <p>"We promise a sanctuary where the noise of the modern world fades into the rustle of deodar leaves. Here, you are not a visitor, but a part of the mountain's eternal story."</p>
+          <p>&quot;We promise a sanctuary where the noise of the modern world fades into the rustle of deodar leaves. Here, you are not a visitor, but a part of the mountain&apos;s eternal story.&quot;</p>
         </div>
         <div className="mt-16 flex flex-col items-center">
           <span className="material-symbols-outlined text-primary text-5xl mb-4" data-icon="mountain_flag">mountain_flag</span>

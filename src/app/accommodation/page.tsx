@@ -157,7 +157,7 @@ export default function Accommodation() {
         <div className="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop text-center max-w-2xl reveal">
           <span className="material-symbols-outlined text-4xl mb-4" style={{fontVariationSettings: "'FILL' 1"}}>leak_remove</span>
           <h2 className="font-headline-lg text-headline-lg mb-4">Winter Comforts</h2>
-          <p className="font-body-lg text-body-lg opacity-90 mb-8">To keep you perfectly cozy during Almora's crisp winter months, room blowers and heaters are available for your comfort. We also offer a room blower for the winter months at a small extra fee.</p>
+          <p className="font-body-lg text-body-lg opacity-90 mb-8">To keep you perfectly cozy during Almora&apos;s crisp winter months, room blowers and heaters are available for your comfort. We also offer a room blower for the winter months at a small extra fee.</p>
           <div className="flex justify-center gap-6">
             <span className="bg-secondary/10 text-secondary-fixed-dim px-4 py-2 border border-secondary/30 font-label-md text-label-md rounded-full">Heaters Available (Nominal Charge)</span>
           </div>

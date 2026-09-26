@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
@@ -46,7 +45,7 @@ export default function Home() {
               Uttarayan implies a northward journey or a transition to brightness and sunlight. We offer a blend of comfort, cultural warmth, and serenity. Situated on the outskirts of Almora, our homestay provides a tranquil escape from the hustle and bustle while keeping you perfectly connected to the city.
             </p>
             <p className="font-body-md text-body-md text-on-surface-variant italic border-l-4 border-surface-container-highest pl-6 py-2">
-              "Almora is not just a place, it's a feeling that lingers in the soul long after you've left its misty embrace."
+              &quot;Almora is not just a place, it&apos;s a feeling that lingers in the soul long after you&apos;ve left its misty embrace.&quot;
             </p>
           </div>
           <div className="lg:col-span-5 lg:col-start-8 relative reveal" style={{transitionDelay: "200ms"}}>
@@ -262,13 +261,13 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 text-left relative">
             <div className="bg-surface-container-low p-8 rounded-lg soft-elevation">
                <p className="font-body-lg text-body-lg text-tertiary mb-6 italic leading-relaxed">
-                 "It felt like home at Uttarayan. It is a family run business with a caretaker available to serve any meal. Perks for being in walkable distance to Nanda devi Temple."
+                 &quot;It felt like home at Uttarayan. It is a family run business with a caretaker available to serve any meal. Perks for being in walkable distance to Nanda devi Temple.&quot;
                </p>
                <span className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">— Happy Guest</span>
             </div>
             <div className="bg-surface-container-low p-8 rounded-lg soft-elevation" style={{transitionDelay: "100ms"}}>
                <p className="font-body-lg text-body-lg text-tertiary mb-6 italic leading-relaxed">
-                 "We had a wonderful stay at Uttarayan The Homestay. The flat was clean, fully equipped and offered stunning views in a great location. The host was exceptional... Had an amazing time at Shailesh’s place. Mall road is at a walking distance so you can walk around and do some local shopping. The place offers a surreal view."
+                 &quot;We had a wonderful stay at Uttarayan The Homestay. The flat was clean, fully equipped and offered stunning views in a great location. The host was exceptional... Had an amazing time at Shailesh’s place. Mall road is at a walking distance so you can walk around and do some local shopping. The place offers a surreal view.&quot;
                </p>
                <span className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">— Guest of Shailesh</span>
             </div>
