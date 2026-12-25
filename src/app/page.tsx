@@ -8,7 +8,17 @@ export default function Home() {
           <img className="w-full h-full object-cover brightness-[0.8] contrast-110 saturate-[1.1]" data-alt="Panoramic view of Almora" src="/hero_new.png" alt="Hero Background"/>
           <div className="absolute inset-0 hero-gradient opacity-60"></div>
         </div>
-        <div className="relative z-10 text-center px-4 max-w-4xl">
+        <div className="relative z-10 text-center px-4 max-w-4xl flex flex-col items-center">
+          <div className="mb-5 p-1.5 rounded-2xl bg-surface-bright/10 backdrop-blur-sm border border-surface-bright/30 shadow-[0_12px_40px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/20">
+            <img
+              src="/logo.jpg"
+              alt="Uttarayan The Homestay Logo"
+              className="h-24 sm:h-28 md:h-32 w-auto object-contain rounded-xl shadow-inner"
+            />
+          </div>
+          <p className="font-label-md text-label-md text-surface-bright/95 tracking-[0.4em] uppercase mb-4 drop-shadow">
+            Heritage &amp; Hospitality
+          </p>
           <h1 className="font-display-lg text-display-lg text-surface-bright mb-6 drop-shadow-lg">
             A Journey Northward.<br/>A Return to Self.
           </h1>
@@ -116,7 +126,7 @@ export default function Home() {
                 <div className="absolute top-4 left-4 bg-surface-bright/90 backdrop-blur px-4 py-1 font-label-md text-label-md text-primary">First Floor</div>
               </div>
               <h3 className="font-headline-md text-headline-md text-tertiary mb-2">The Celestial Suite</h3>
-              <p className="font-body-md text-body-md text-on-surface-variant mb-6">A sprawling suite with a private wooden balcony offering 180-degree mountain views and a cozy fireplace corner.</p>
+              <p className="font-body-md text-body-md text-on-surface-variant mb-6">A sprawling suite with a private wooden balcony offering 180-degree mountain views.</p>
               <Link href="/accommodation" className="border border-tertiary px-6 py-2 font-label-md text-label-md hover:bg-tertiary hover:text-on-primary transition-all inline-block">View Details</Link>
             </div>
             <div className="group cursor-pointer reveal" style={{transitionDelay: "200ms"}}>
@@ -191,7 +201,7 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
             <div className="group relative aspect-[3/4] overflow-hidden reveal">
-              <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/places/kasar.png" alt="Kasar Devi"/>
+              <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/places/Kasar Devi Temple.jpg" alt="Kasar Devi"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
               <div className="absolute bottom-6 left-6 text-white">
                 <h4 className="font-title-lg text-title-lg mb-1">Kasar Devi</h4>
@@ -199,7 +209,7 @@ export default function Home() {
               </div>
             </div>
             <div className="group relative aspect-[3/4] overflow-hidden reveal" style={{transitionDelay: "100ms"}}>
-              <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/places/nanda.png" alt="Nanda Devi Temple"/>
+              <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/places/Nanda Devi Temple.jpg" alt="Nanda Devi Temple"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
               <div className="absolute bottom-6 left-6 text-white">
                 <h4 className="font-title-lg text-title-lg mb-1">Nanda Devi Temple</h4>
@@ -207,7 +217,7 @@ export default function Home() {
               </div>
             </div>
             <div className="group relative aspect-[3/4] overflow-hidden reveal" style={{transitionDelay: "200ms"}}>
-              <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/places/binsar.png" alt="Binsar Forest"/>
+              <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/places/Binsar Forest.jpg" alt="Binsar Forest"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
               <div className="absolute bottom-6 left-6 text-white">
                 <h4 className="font-title-lg text-title-lg mb-1">Binsar Forest</h4>
@@ -215,7 +225,7 @@ export default function Home() {
               </div>
             </div>
             <div className="group relative aspect-[3/4] overflow-hidden reveal" style={{transitionDelay: "300ms"}}>
-              <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/places/jageshwar.png" alt="Jageshwar Dham"/>
+              <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/places/Jageshwar Dham.jpg" alt="Jageshwar Dham"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
               <div className="absolute bottom-6 left-6 text-white">
                 <h4 className="font-title-lg text-title-lg mb-1">Jageshwar Dham</h4>
@@ -223,12 +233,10 @@ export default function Home() {
               </div>
             </div>
             <div className="group relative aspect-[3/4] overflow-hidden reveal" style={{transitionDelay: "400ms"}}>
-              <div className="w-full h-full bg-surface-container-highest flex items-center justify-center">
-                  <span className="text-on-surface-variant font-label-md uppercase tracking-widest text-center px-4">(Image to be added)</span>
-              </div>
+              <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/places/Chitai Golu Devta.jpg" alt="Chitai Golu Devta Temple"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
               <div className="absolute bottom-6 left-6 text-white">
-                <h4 className="font-title-lg text-title-lg mb-1">Chitai Golu Devta</h4>
+                <h4 className="font-title-lg text-title-lg mb-1">Chitai Golu Devta Temple</h4>
                 <p className="font-label-md text-xs opacity-80 uppercase tracking-widest">15 KM Away</p>
               </div>
             </div>
@@ -258,16 +266,22 @@ export default function Home() {
       <section className="py-[120px] bg-surface-bright">
         <div className="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop text-center reveal">
           <span className="material-symbols-outlined text-primary text-5xl mb-8">format_quote</span>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 text-left relative">
-            <div className="bg-surface-container-low p-8 rounded-lg soft-elevation">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-left relative">
+            <div className="bg-surface-container-low p-8 rounded-lg soft-elevation flex flex-col justify-between">
                <p className="font-body-lg text-body-lg text-tertiary mb-6 italic leading-relaxed">
                  &quot;It felt like home at Uttarayan. It is a family run business with a caretaker available to serve any meal. Perks for being in walkable distance to Nanda devi Temple.&quot;
                </p>
                <span className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">— Happy Guest</span>
             </div>
-            <div className="bg-surface-container-low p-8 rounded-lg soft-elevation" style={{transitionDelay: "100ms"}}>
+            <div className="bg-surface-container-low p-8 rounded-lg soft-elevation flex flex-col justify-between" style={{transitionDelay: "100ms"}}>
                <p className="font-body-lg text-body-lg text-tertiary mb-6 italic leading-relaxed">
-                 &quot;We had a wonderful stay at Uttarayan The Homestay. The flat was clean, fully equipped and offered stunning views in a great location. The host was exceptional... Had an amazing time at Shailesh’s place. Mall road is at a walking distance so you can walk around and do some local shopping. The place offers a surreal view.&quot;
+                 &quot;We had a wonderful stay at Uttarayan The Homestay. The flat was clean, fully equipped and offered stunning views in a great location. The host was exceptional, communicated well, and incredibly helpful with our specific needs to our elderly parents as well as us. We would highly recommend this place and will definitely visit again soon.&quot;
+               </p>
+               <span className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">— Verified Guest</span>
+            </div>
+            <div className="bg-surface-container-low p-8 rounded-lg soft-elevation flex flex-col justify-between" style={{transitionDelay: "200ms"}}>
+               <p className="font-body-lg text-body-lg text-tertiary mb-6 italic leading-relaxed">
+                 &quot;Had an amazing time at Shailesh’s place. It was easy to find. Mall road is at a walking distance so you can walk around and do some local shopping. The place offers a surreal view.&quot;
                </p>
                <span className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">— Guest of Shailesh</span>
             </div>
